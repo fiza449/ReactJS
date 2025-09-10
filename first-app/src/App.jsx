@@ -11,7 +11,7 @@ export default function App(){
 		return(
 			<Main
 				key={EachInfo.id}
-				entry = {EachInfo}
+				{...EachInfo}
 			/>
 		)
 	})

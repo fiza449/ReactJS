@@ -1,6 +1,5 @@
 import React from "react";
 export default function Main(props){
-	console.log(props)
 	return(
 		<article>
 			<div className="main-image-container">
@@ -9,10 +8,10 @@ export default function Main(props){
 			<div>
 				<img src="/src/marker.png" alt="marker" />
 				<span>{props.country}</span>
-				<a href={props.Map}>View on Google Map</a>
-				<h2>{props.title}</h2>
+				<a href={props.googleMapLink}>View on Google Map</a>
+				<h2>{props.names}</h2>
 				<h6>{props.date}</h6>
-				<p>{props.info}</p>
+				<p>{props.about}</p>
 			</div>
 		</article>	
 	)

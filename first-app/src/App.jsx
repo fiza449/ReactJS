@@ -7,19 +7,11 @@ import Geiranger from '/src/geiranger.jpg'
 import data from "/src/Data.js"
 
 export default function App(){
-	const AllData = data.map((EachInfo,index) => {
+	const AllData = data.map((EachInfo) => {
 		return(
 			<Main
-				key={index}
-				img={{
-					src:EachInfo.img.src,
-					alt:EachInfo.img.alt
-				}}
-				country={EachInfo.country}
-				Map={EachInfo.googleMapLink}
-				title={EachInfo.names}
-				date={EachInfo.date}
-				info={EachInfo.about} 
+				key={EachInfo.id}
+				entry = {EachInfo}
 			/>
 		)
 	})
